@@ -70,7 +70,7 @@ The solution enables users to:
 
 ## 1. Operational Performance Dashboard
 
-![Operational Dashboard](operational-performance-dashboard.JPg)
+![Operational Dashboard](operational-performance-dashboard.jpg)
 
 Executive dashboard providing an overview of operational KPIs, including workload distribution, monthly claim trends, case ageing, tier distribution, and adjuster compliance.
 
@@ -78,7 +78,7 @@ Executive dashboard providing an overview of operational KPIs, including workloa
 
 ## 2. Case Management Dashboard
 
-![Case Management](case-management-dashboard.JPg)
+![Case Management](case-management-dashboard.jpg)
 
 Centralized operational workspace used to manage active marine cargo claims, monitor claim status, survey locations, reserves, document completion, and ageing.
 
@@ -86,7 +86,7 @@ Centralized operational workspace used to manage active marine cargo claims, mon
 
 ## 3. SLA Monitoring Dashboard (Tier 1)
 
-![Tier 1 SLA](sla-monitoring-tier1.JPg)
+![Tier 1 SLA](sla-monitoring-tier1.jpg)
 
 Dedicated workflow monitoring for Tier 1 claims with independent SLA tracking to support different claim handling processes
 
@@ -94,7 +94,7 @@ Dedicated workflow monitoring for Tier 1 claims with independent SLA tracking to
 
 ## 4. SLA Monitoring Dashboard (Tier 2)
 
-![Tier 2 SLA](sla-monitoring-tier2.JPg)
+![Tier 2 SLA](sla-monitoring-tier2.jpg)
 
 Dedicated workflow monitoring for Tier 2 claims with independent SLA tracking to support different claim handling processes.
 
@@ -102,7 +102,7 @@ Dedicated workflow monitoring for Tier 2 claims with independent SLA tracking to
 
 ## 4. SLA Monitoring Dashboard (Tier 3)
 
-![Tier 2 SLA](sla-monitoring-tier3.JPg)
+![Tier 2 SLA](sla-monitoring-tier3.jpg)
 
 Dedicated workflow monitoring for Tier 3 claims with independent SLA tracking to support different claim handling processes.
 
