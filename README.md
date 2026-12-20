@@ -1,37 +1,22 @@
 # 📋 Marine Cargo Claims Workflow & Case Management Dashboard
 
-> An automated Microsoft Excel dashboard for managing marine cargo insurance claims, monitoring operational workflows, and tracking Service Level Agreement (SLA) compliance.
-
-![Operational Dashboard](operational-performance-dashboard.png)
-
----
-
-# 📌 Overview
-
-This project demonstrates the development of an operational workflow and case management dashboard using Microsoft Excel for marine cargo insurance claims.
-
+This project demonstrates the development of an integrated operational workflow and case management dashboard using Microsoft Excel for marine cargo insurance claims.
 The dashboard centralizes operational claim data into an interactive management system, enabling adjusters and management to monitor active cases, track claim progress, evaluate SLA compliance, and analyze operational performance.
-
-Originally developed to support daily claim operations, this solution significantly reduced manual monitoring and improved visibility throughout the entire claim handling process.
-
-> **Note:** This repository is shared for portfolio purposes only. All confidential business information has been removed or anonymized.
+Originally developed to support daily claim operations, this solution reduces manual monitoring activities and improves visibility throughout the claim handling process.
 
 ---
 
 # 🎯 Business Problem
 
-Managing dozens of active insurance claims simultaneously presents several operational challenges.
-
+Managing multiple active insurance claims simultaneously presents several operational challenges.
 Without an integrated monitoring system, it becomes difficult to:
-
-- Track active claim cases
-- Monitor claim ageing
-- Ensure report submission complies with SLA
-- Monitor adjuster workload
-- Identify overdue activities
-- Produce operational summaries for management
-
-Manual monitoring using spreadsheets increased the risk of missed deadlines and reduced operational visibility.
+•	Track active claim cases.
+•	Monitor claim ageing.
+•	Ensure report submission complies with SLA.
+•	Monitor adjuster workload.
+•	Identify overdue activities.
+•	Produce operational summaries for management.
+Manual monitoring using spreadsheets increases the risk of missed deadlines and reduces operational visibility.
 
 ---
 
@@ -80,18 +65,12 @@ The solution enables users to:
 - Adjuster Compliance
 - Executive KPI Summary
 
-### 🌍 Geographic Analysis
-
-- Survey Location Distribution
-- Province-based Operational Analysis
-
----
 
 # 📊 Dashboard Preview
 
 ## 1. Operational Performance Dashboard
 
-![Operational Dashboard](operational-performance-dashboard.png)
+![Operational Dashboard](operational-performance-dashboard.JPg)
 
 Executive dashboard providing an overview of operational KPIs, including workload distribution, monthly claim trends, case ageing, tier distribution, and adjuster compliance.
 
@@ -99,7 +78,7 @@ Executive dashboard providing an overview of operational KPIs, including workloa
 
 ## 2. Case Management Dashboard
 
-![Case Management](case-management-dashboard.png)
+![Case Management](case-management-dashboard.JPg)
 
 Centralized operational workspace used to manage active marine cargo claims, monitor claim status, survey locations, reserves, document completion, and ageing.
 
@@ -107,25 +86,25 @@ Centralized operational workspace used to manage active marine cargo claims, mon
 
 ## 3. SLA Monitoring Dashboard (Tier 1)
 
-![Tier 1 SLA](sla-monitoring-tier1.png)
+![Tier 1 SLA](sla-monitoring-tier1.JPg)
 
-Workflow monitoring dashboard for Tier 1 claims, tracking compliance with Initial Advice (IA), Preliminary Report (PR), and Detailed Final Report (DFR) Service Level Agreements.
+Dedicated workflow monitoring for Tier 1 claims with independent SLA tracking to support different claim handling processes
 
 ---
 
 ## 4. SLA Monitoring Dashboard (Tier 2)
 
-![Tier 2 SLA](sla-monitoring-tier2.png)
+![Tier 2 SLA](sla-monitoring-tier2.JPg)
 
 Dedicated workflow monitoring for Tier 2 claims with independent SLA tracking to support different claim handling processes.
 
 ---
 
-## 5. Survey Location Distribution
+## 4. SLA Monitoring Dashboard (Tier 3)
 
-![Survey Location](survey-location-distribution.png)
+![Tier 2 SLA](sla-monitoring-tier3.JPg)
 
-Geographic visualization showing the distribution of survey and loss locations across Indonesian provinces, supporting operational planning and workload analysis.
+Dedicated workflow monitoring for Tier 3 claims with independent SLA tracking to support different claim handling processes.
 
 ---
 
